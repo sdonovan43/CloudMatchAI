@@ -71,7 +71,7 @@ candidate:
     - "Git/TFS"
     - "Agile/Scrum"
     - "CI/CD fundamentals"
-  experience_years: null
+  experience_years: 20
   experience_summary: >
     Principal-level data engineering and cloud architecture career spanning energy, finance,
     and consulting sectors. Certifications: DP-900 (Microsoft Azure Data Fundamentals).
